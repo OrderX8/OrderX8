@@ -6,6 +6,10 @@
 Hello! I'm OrderX, a software developer learning game development and 3d graphics.
 
 ## Projects
+### [Godot Shader Collection](https://github.com/OrderX8/OrderX-Godot-Shaders.git)
+
+A small open-source Godot shader collection made by me for practicing GDShader code.
+
 ### 3D Models/Renders
 
 <img src="https://i.pinimg.com/736x/ee/b1/1b/eeb11bc95c5854ea02359b24bc90d147.jpg" width="300">
