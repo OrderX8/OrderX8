@@ -8,6 +8,8 @@ Hello! I'm OrderX, a software developer learning game development and 3d graphic
 ## Projects
 ### [Godot Shader Collection](https://github.com/OrderX8/OrderX-Godot-Shaders.git)
 
+<img src="https://raw.githubusercontent.com/OrderX8/OrderX-Godot-Shaders/bc4766443d199298e053896b10525363a69a2f2c/others/icon.svg" alt="OrderX Godot Shader Project Icon" width="300">
+
 A small open-source Godot shader collection made by me for practicing GDShader code.
 
 ### 3D Models/Renders
